@@ -12,7 +12,6 @@ The system uses an **NVIDIA Jetson Orin Nano** for camera processing and AI-base
 
 - **Driver Drowsiness Detection:** Camera-based monitoring using Eye Aspect Ratio (EAR).
 - **Facial Recognition:** Facial identification for driver verification and proposed license validation.
-- **Alcohol Detection:** MQ-3 sensor-based alcohol monitoring.
 - **Pulse Monitoring:** Driver pulse-rate monitoring using a pulse sensor.
 - **Lane Detection:** Camera-based road and lane analysis.
 - **Emergency Assistance:** GPS location tracking and GSM-based emergency notifications.
@@ -23,7 +22,6 @@ The system uses an **NVIDIA Jetson Orin Nano** for camera processing and AI-base
 - NVIDIA Jetson Orin Nano
 - ESP32-WROOM-32D
 - Camera Modules
-- MQ-3 Alcohol Sensor
 - Pulse Sensor
 - NEO-6M GPS Module
 - GSM Module
