@@ -1,0 +1,13 @@
+Component	                    Model                    specification	Purpose
+Main processor	      NVIDIA Jetson Orin Nano	      AI processing and camera analysis
+Microcontroller	         ESP32-WROOM-32D	        Sensor data acquisition
+Camera 1	               USB Camera module	           Driver monitoring
+Camera 2	               Camera module               	Road and lane monitoring
+Pulse sensor	           Pulse sensor	               Driver pulse monitoring
+GPS	                     NEO-6M	                     Location tracking
+GSM	                     SIM800L	                 Emergency notifications
+Servo driver	           PCA9685	                      Servo control
+Servo motors	           SG90 Two servo motors	         Safe-stop control
+Seatbelt sensor	         Seatbelt latch sensor	        Seatbelt status
+Emergency input	         Push button	            Manual emergency activation
+Display	                  lcd display             Onboard display	System status
