@@ -1,6 +1,6 @@
 ## 🎥 prototype & testing 
 
-[▶ Watch the Prototype & testing ](https://github.com/Vikumar-labs/Proactive-Chauffeur-Monitoring-Assistance-System-PCMAS-/tree/main/Prototype%20Images)
+[ Prototype & testing ](https://github.com/Vikumar-labs/Proactive-Chauffeur-Monitoring-Assistance-System-PCMAS-/tree/main/Prototype%20Images)
 
 # Proactive Chauffeur Monitoring and Assistance System (PCMAS)
 **Project Status:** Completed
